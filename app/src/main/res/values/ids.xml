@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="addTxRoot" type="id" />
+    <item name="btnBack" type="id" />
+    <item name="tabExpense" type="id" />
+    <item name="tabIncome" type="id" />
+    <item name="tvTabExpense" type="id" />
+    <item name="tvTabIncome" type="id" />
+    <item name="etAmount" type="id" />
+    <item name="etNote" type="id" />
+    <item name="tvSelectedDate" type="id" />
+    <item name="cardDatePicker" type="id" />
+    <item name="catFood" type="id" />
+    <item name="catShopping" type="id" />
+    <item name="catTransport" type="id" />
+    <item name="catHousing" type="id" />
+    <item name="catHealth" type="id" />
+    <item name="catOther" type="id" />
+</resources>
